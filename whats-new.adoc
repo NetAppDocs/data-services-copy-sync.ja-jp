@@ -573,7 +573,7 @@ NetAppコンソールのシステム ページから直接同期関係を設定�
 
 システム ページから、あるシステムを別のシステムの上にドラッグ アンド ドロップすることで、同期関係を設定できるようになりました。
 
-image:https://raw.githubusercontent.com/NetAppDocs/data-services-copy-sync/main/media/screenshot-enable-drag-and-drop.png["NetApp Consoleの通知センターを示すスクリーンショット。"]
+image:screenshot-enable-drag-and-drop.png["NetApp Consoleの通知センターを示すスクリーンショット。"]
 
 
 
@@ -581,7 +581,7 @@ image:https://raw.githubusercontent.com/NetAppDocs/data-services-copy-sync/main/
 
 システム ページからシステムを選択し、右側のパネルから同期オプションを選択することで、Azure Blob Storage または Google Cloud Storage の同期関係を設定できるようになりました。
 
-image:https://raw.githubusercontent.com/NetAppDocs/data-services-copy-sync/main/media/screenshot-enable-panel.png["NetApp Consoleの通知センターを示すスクリーンショット。"]
+image:screenshot-enable-panel.png["NetApp Consoleの通知センターを示すスクリーンショット。"]
 
 
 
@@ -714,7 +714,7 @@ https://docs.netapp.com/us-en/data-services-copy-sync/task-managing-relationship
 
 同期関係に新しい *通知* 設定が利用できるようになりました。この設定により、 NetAppコンソールの通知センターでCloud Sync通知を受信するかどうかを選択できます。成功したデータ同期、失敗したデータ同期、キャンセルされたデータ同期に関する通知を有効にすることができます。
 
-image:https://raw.githubusercontent.com/NetAppDocs/data-services-copy-sync/main/media/screenshot-notification-center.png["NetApp Consoleの通知センターを示すスクリーンショット。"]
+image:screenshot-notification-center.png["NetApp Consoleの通知センターを示すスクリーンショット。"]
 
 https://docs.netapp.com/us-en/data-services-copy-sync/task-managing-relationships.html#change-the-settings-for-a-sync-relationship["同期関係の設定の変更について詳しくは、こちらをご覧ください。"]。
 
@@ -744,7 +744,7 @@ https://docs.netapp.com/us-en/data-services-copy-sync/task-managing-data-brokers
 
 同期ダッシュボードの内容をフィルタリングして、特定のステータスに一致する同期関係をより簡単に見つけることができるようになりました。たとえば、失敗したステータスの同期関係をフィルタリングすることができます
 
-image:https://raw.githubusercontent.com/NetAppDocs/data-services-copy-sync/main/media/screenshot-sync-filter.png["ダッシュボードの上部にある同期ステータスによるフィルター オプションを示すスクリーンショット。"]
+image:screenshot-sync-filter.png["ダッシュボードの上部にある同期ステータスによるフィルター オプションを示すスクリーンショット。"]
 
 
 
@@ -758,7 +758,7 @@ image:https://raw.githubusercontent.com/NetAppDocs/data-services-copy-sync/main/
 
 ダッシュボードを同期関係名で並べ替えるようになりました。
 
-image:https://raw.githubusercontent.com/NetAppDocs/data-services-copy-sync/main/media/screenshot-sync-sort.png["ダッシュボードから利用できる「名前で並べ替え」オプションを示すスクリーンショット。"]
+image:screenshot-sync-sort.png["ダッシュボードから利用できる「名前で並べ替え」オプションを示すスクリーンショット。"]
 
 
 
@@ -767,7 +767,7 @@ image:https://raw.githubusercontent.com/NetAppDocs/data-services-copy-sync/main/
 
 前回のリリースでは、 Cloud Syncと Cloud Data Sense の統合を導入しました。今回のアップデートでは、同期関係の作成が容易になり、統合が強化されました。  Cloud Data Sense からデータ同期を開始すると、すべてのソース情報が 1 つのステップにまとめられ、いくつかの重要な詳細を入力するだけで済みます。
 
-image:https://raw.githubusercontent.com/NetAppDocs/data-services-copy-sync/main/media/screenshot-sync-data-sense.png["Cloud Data Sense から直接新しい同期を開始した後に表示される Data Sense 統合ページを示すスクリーンショット。"]
+image:screenshot-sync-data-sense.png["Cloud Data Sense から直接新しい同期を開始した後に表示される Data Sense 統合ページを示すスクリーンショット。"]
 
 
 
@@ -783,11 +783,11 @@ image:https://raw.githubusercontent.com/NetAppDocs/data-services-copy-sync/main/
 
 たとえば、新しい同期関係を作成するときは、特定のデータ ブローカーではなく、関係で使用するデータ ブローカー グループを選択します。
 
-image:https://raw.githubusercontent.com/NetAppDocs/data-services-copy-sync/main/media/screenshot-sync-select-data-broker-group.png["データ ブローカー グループの選択を示す同期関係ウィザードのスクリーンショット。"]
+image:screenshot-sync-select-data-broker-group.png["データ ブローカー グループの選択を示す同期関係ウィザードのスクリーンショット。"]
 
 *データ ブローカーの管理* タブには、データ ブローカー グループが管理している同期関係の数も表示されます。
 
-image:https://raw.githubusercontent.com/NetAppDocs/data-services-copy-sync/main/media/screenshot-sync-group-relationships.png["データ ブローカー グループと、そのグループの詳細 (管理しているリレーションシップの数など) を表示する「データ ブローカーの管理」ページのスクリーンショット。"]
+image:screenshot-sync-group-relationships.png["データ ブローカー グループと、そのグループの詳細 (管理しているリレーションシップの数など) を表示する「データ ブローカーの管理」ページのスクリーンショット。"]
 
 
 
